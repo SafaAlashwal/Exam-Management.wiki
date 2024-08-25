@@ -7,11 +7,11 @@
 
 تلقائي مع مراعاة متطلبات الطلاب والمواد المتاحة، إجراء الامتحانات إلكترونيًا عبر أجهزة الكمبيوتر،
 
-![](https://github.com/SafaAlashwal/Exam-Management/examdoc.jpg)
+![](https://github.com/SafaAlashwal/Exam-Management/blob/master/examdoc.jpg)
+
 
 <h2>:الوظائف المتاحة في نظام الامتحانات</h2>
 <li>بنك الاسئلة</li>
 <li>اعدادات نوع الاختبار</li>
 <li>انشاء اختبار</li>
 <li>نماذج</li
-
